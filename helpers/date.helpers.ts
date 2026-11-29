@@ -17,7 +17,7 @@ export const dayjsUtc = dayjs;
 
 export const dayjsSchema = z.instanceof(
 	dayjsUtc as unknown as typeof dayjsUtc.Dayjs,
-	{ message: "Invalid Date" },
+	{ error: "Invalid Date" },
 );
 
 export type TZodDayjs = typeof dayjsSchema;
